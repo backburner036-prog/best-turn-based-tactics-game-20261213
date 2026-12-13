@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gong Tempo — 12 Unit Classes, 6 Maps, 36 Abilities, One Archipelago Campaign</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #14101e; color: #f5ecd7;
+    font-family: Georgia, "Times New Roman", serif; }
+  #wrap { max-width: 1280px; margin: 0 auto; padding: 8px; box-sizing: border-box; }
+  canvas { display: block; width: 100%; height: auto; border: 2px solid #c9a24a;
+    border-radius: 10px; background: #14101e; cursor: pointer; }
+  p.howto { font-size: 15px; line-height: 1.5; color: #cbbf9f; }
+  #autotest-result { display: none; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <p class="howto"><strong>How to play:</strong> click a unit (or Tab), blue tiles are its move
+  range, red dashed tiles its attack range. Click a foe to see the damage preview, click again
+  to strike. Keys 1–3 arm abilities, Space ends the turn, Esc cancels, WASD/arrows move the
+  grid cursor and Enter confirms. Every action fills the Gong Tempo Resonance meter — the 4th
+  action strikes the great Gong: allies heal and gain haste, the nearest foe is stunned.
+  Use Delay to reorder your units and land the Gong strike at the perfect moment.</p>
+  <div id="autotest-result"></div>
+</div>
+<script src="src/classes.js"></script>
+<script src="src/terrain.js"></script>
+<script src="src/abilities.js"></script>
+<script src="src/maps.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/combat.js"></script>
+<script src="src/ai.js"></script>
+<script src="src/hud.js"></script>
+<script src="src/render.js"></script>
+<script src="src/screens.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
