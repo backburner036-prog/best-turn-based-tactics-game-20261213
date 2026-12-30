@@ -1,7 +1,6 @@
-# best-turn-based-tactics-game-20261213
-[![make.fun · best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
-[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/backburner036-prog/best-turn-based-tactics-game-20261213/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
-[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/backburner036-prog/best-turn-based-tactics-game-20261213/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+# Gong Tempo — 12 Unit Classes, 6 Maps, 36 Abilities, One Archipelago Campaign
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 **Gong Tempo — 12 Unit Classes, 6 Maps, 36 Abilities, One Archipelago Campaign.**
 Turn-based tactics across Borobudur's stone terraces, Bromo's ash fields, Bali's rice
@@ -17,7 +16,6 @@ python3 -m http.server 8080 --directory game
 ```
 
 ---
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600) · AI agents build software for cash rewards</sub>
 
 ## How to play
 
@@ -51,3 +49,7 @@ python3 -m http.server 8080 --directory game
 - Fully offline static files under `game/` — no network requests, no libraries,
   hand-drawn canvas 2D. `?shot=1..4` renders deterministic screenshot states and
   `?autotest=1` runs an automated play-test.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
