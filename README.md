@@ -55,3 +55,5 @@ python3 -m http.server 8080 --directory game
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+**Docs:** [Troubleshooting](docs/TROUBLESHOOTING.md)
