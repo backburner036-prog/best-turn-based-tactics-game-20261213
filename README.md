@@ -1,5 +1,7 @@
 # Gong Tempo — 12 Unit Classes, 6 Maps, 36 Abilities, One Archipelago Campaign
 
+Docs: [FAQ](FAQ.md) · [AGENTS.md](AGENTS.md) · [CHANGELOG](CHANGELOG.md)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 **Gong Tempo — 12 Unit Classes, 6 Maps, 36 Abilities, One Archipelago Campaign.**
